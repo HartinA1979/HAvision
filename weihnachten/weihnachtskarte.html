@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>HA-vision – Frohe Weihnachten (Video-Abspann 1920×1080)</title>
+<style>
+  @font-face { font-family: "Great Vibes"; src: url(fonts/greatvibes.woff2) format("woff2"); font-weight: 400; }
+  @font-face { font-family: "Inter"; src: url(fonts/inter.woff2) format("woff2"); font-weight: 300 500; }
+
+  :root {
+    --gold: #e3c27a;
+    --gold-soft: #f4e2b4;
+    --ice: #cfe0f5;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; background: #050b1a; }
+
+  .card {
+    position: relative;
+    width: 1920px; height: 1080px;
+    overflow: hidden;
+    background:
+      radial-gradient(ellipse 60% 55% at 50% 42%, rgba(23,105,210,.30) 0%, rgba(23,105,210,0) 70%),
+      radial-gradient(ellipse at 50% 120%, #10284f 0%, #0a1834 45%, #050b1a 100%);
+    font-family: "Inter", sans-serif;
+  }
+
+  /* Lichter-Bokeh und Schnee werden per Script erzeugt */
+  .layer { position: absolute; inset: 0; pointer-events: none; }
+  .bokeh span { position: absolute; border-radius: 50%; filter: blur(6px); }
+  .snow span { position: absolute; border-radius: 50%; background: #fff; }
+  .snow span.px { border-radius: 1px; }
+
+  /* Hängende Christbaumkugeln */
+  .ornament { position: absolute; top: 0; }
+  .ornament .thread { width: 1.5px; margin: 0 auto; background: linear-gradient(var(--gold), rgba(227,194,122,.55)); }
+
+  /* Schneehügel unten */
+  .hills { position: absolute; left: 0; bottom: 0; width: 100%; }
+
+  /* Inhalt */
+  .content {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center;
+    padding-bottom: 40px;
+  }
+  .logo {
+    width: 430px; height: auto;
+    filter: brightness(0) invert(1) drop-shadow(0 0 18px rgba(207,224,245,.35));
+    margin-bottom: 54px;
+  }
+  h1 {
+    font-family: "Great Vibes", cursive;
+    font-weight: 400;
+    font-size: 190px;
+    line-height: 1;
+    color: var(--gold);
+    background: linear-gradient(180deg, var(--gold-soft) 10%, var(--gold) 55%, #b98f45 100%);
+    -webkit-background-clip: text; background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 4px 22px rgba(227,194,122,.28));
+    padding: 0 40px 10px;
+    word-spacing: .18em;
+  }
+  .divider { display: flex; align-items: center; gap: 22px; margin: 26px 0 34px; }
+  .divider i { display: block; width: 190px; height: 1px; }
+  .divider i:first-child { background: linear-gradient(90deg, rgba(227,194,122,0), var(--gold)); }
+  .divider i:last-child  { background: linear-gradient(90deg, var(--gold), rgba(227,194,122,0)); }
+  .message {
+    font-weight: 300;
+    font-size: 38px;
+    letter-spacing: .01em;
+    line-height: 1.5;
+    color: var(--ice);
+  }
+  .message strong { font-weight: 500; color: #fff; }
+</style>
+</head>
+<body>
+<div class="card" id="card">
+  <div class="layer bokeh" id="bokeh"></div>
+
+  <!-- Kugeln: links und rechts außerhalb des Textbereichs -->
+  <div class="ornament" style="left:190px"   data-len="250" data-size="78"  data-color="gold"></div>
+  <div class="ornament" style="left:300px"   data-len="140" data-size="54"  data-color="blue"></div>
+  <div class="ornament" style="left:395px"   data-len="320" data-size="44"  data-color="silver"></div>
+  <div class="ornament" style="right:395px"  data-len="300" data-size="46"  data-color="silver"></div>
+  <div class="ornament" style="right:290px"  data-len="170" data-size="58"  data-color="gold"></div>
+  <div class="ornament" style="right:180px"  data-len="270" data-size="80"  data-color="blue"></div>
+
+  <svg class="hills" viewBox="0 0 1920 220" preserveAspectRatio="none" height="220">
+    <defs>
+      <linearGradient id="h1" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#9fb6d6" stop-opacity=".35"/>
+        <stop offset="1" stop-color="#5d78a3" stop-opacity=".15"/>
+      </linearGradient>
+      <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#e8f0fb" stop-opacity=".55"/>
+        <stop offset="1" stop-color="#9fb6d6" stop-opacity=".25"/>
+      </linearGradient>
+    </defs>
+    <path d="M0 120 C 300 60, 560 150, 900 105 S 1500 50, 1920 110 L1920 220 L0 220 Z" fill="url(#h1)"/>
+    <path d="M0 175 C 380 120, 700 200, 1060 160 S 1650 130, 1920 170 L1920 220 L0 220 Z" fill="url(#h2)"/>
+  </svg>
+
+  <div class="layer snow" id="snow"></div>
+
+  <div class="content">
+    <img class="logo" src="../design/img/logo.webp" alt="HA-vision">
+    <h1>Frohe Weihnachten</h1>
+    <div class="divider">
+      <i></i>
+      <svg width="34" height="34" viewBox="-17 -17 34 34" aria-hidden="true">
+        <path d="M0-16 L3.2-3.2 L16 0 L3.2 3.2 L0 16 L-3.2 3.2 L-16 0 L-3.2-3.2 Z" fill="#e3c27a"/>
+        <circle r="2.2" fill="#fff8e6"/>
+      </svg>
+      <i></i>
+    </div>
+    <p class="message">Danke für Ihr Vertrauen und die gute Zusammenarbeit.<br>
+      Wir wünschen Ihnen <strong>besinnliche Feiertage</strong>.</p>
+  </div>
+</div>
+
+<script>
+  // Fester Seed, damit jedes Rendering gleich aussieht
+  let seed = 20261224;
+  const rnd = () => (seed = (seed * 1664525 + 1013904223) % 4294967296) / 4294967296;
+
+  // Textbereich, in dem keine großen Flocken liegen sollen
+  const inText = (x, y) => x > 420 && x < 1500 && y > 230 && y < 870;
+
+  // Bokeh-Lichter
+  const bokeh = document.getElementById('bokeh');
+  const bokehColors = ['227,194,122', '23,105,210', '207,224,245', '20,184,166'];
+  for (let i = 0; i < 26; i++) {
+    const s = 30 + rnd() * 110, x = rnd() * 1920, y = rnd() * 1080;
+    const c = bokehColors[Math.floor(rnd() * bokehColors.length)];
+    const a = inText(x, y) ? 0.05 : 0.08 + rnd() * 0.12;
+    const el = document.createElement('span');
+    el.style.cssText = `left:${x - s/2}px;top:${y - s/2}px;width:${s}px;height:${s}px;` +
+      `background:radial-gradient(circle, rgba(${c},${a * 1.6}) 0%, rgba(${c},${a}) 55%, rgba(${c},0) 72%)`;
+    bokeh.appendChild(el);
+  }
+
+  // Schnee: runde Flocken plus ein paar quadratische "Pixel"-Flocken wie im Logo
+  const snow = document.getElementById('snow');
+  for (let i = 0; i < 420; i++) {
+    const x = rnd() * 1920, y = rnd() * 1080;
+    let s = rnd() < 0.85 ? 1.5 + rnd() * 3 : 4 + rnd() * 5;
+    if (inText(x, y)) s = Math.min(s, 2.6);
+    const px = rnd() < 0.12;
+    const el = document.createElement('span');
+    if (px) el.className = 'px';
+    const blur = s > 6 ? 1.6 : s > 4 ? .6 : 0;
+    const op = inText(x, y) ? .35 + rnd() * .3 : .45 + rnd() * .5;
+    el.style.cssText = `left:${x}px;top:${y}px;width:${s}px;height:${s}px;opacity:${op};` +
+      (blur ? `filter:blur(${blur}px);` : '') +
+      (px ? `background:${rnd() < .5 ? '#e3c27a' : '#cfe0f5'};transform:rotate(${rnd()*45}deg);` : '') +
+      `box-shadow:0 0 ${s * 1.5}px rgba(255,255,255,.5)`;
+    snow.appendChild(el);
+  }
+
+  // Christbaumkugeln als SVG
+  const palettes = {
+    gold:   ['#fff3cf', '#e3c27a', '#8a6424'],
+    blue:   ['#bcd8ff', '#1769d2', '#0a2a5e'],
+    silver: ['#ffffff', '#c3cfdf', '#5d6b80'],
+  };
+  document.querySelectorAll('.ornament').forEach((o, idx) => {
+    const len = +o.dataset.len, size = +o.dataset.size, [hl, mid, dark] = palettes[o.dataset.color];
+    const id = 'g' + idx;
+    o.innerHTML = `
+      <div class="thread" style="height:${len}px"></div>
+      <svg width="${size}" height="${size * 1.18}" viewBox="0 0 100 118" style="display:block;margin-top:-2px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.45))">
+        <defs>
+          <radialGradient id="${id}" cx="36%" cy="40%" r="70%">
+            <stop offset="0" stop-color="${hl}"/>
+            <stop offset=".45" stop-color="${mid}"/>
+            <stop offset="1" stop-color="${dark}"/>
+          </radialGradient>
+        </defs>
+        <rect x="38" y="0" width="24" height="16" rx="3" fill="#d9bb72"/>
+        <rect x="38" y="4" width="24" height="2" fill="#a7843f"/>
+        <rect x="38" y="10" width="24" height="2" fill="#a7843f"/>
+        <circle cx="50" cy="66" r="50" fill="url(#${id})"/>
+        <ellipse cx="34" cy="46" rx="11" ry="7" fill="#fff" opacity=".45" transform="rotate(-30 34 46)"/>
+        <path d="M6 70 Q50 86 94 70" stroke="#fff" stroke-opacity=".28" stroke-width="2.5" fill="none"/>
+      </svg>`;
+    const w = size;
+    o.style.width = w + 'px';
+    o.querySelector('.thread').style.marginLeft = (w / 2 - 0.75) + 'px';
+  });
+</script>
+</body>
+</html>
