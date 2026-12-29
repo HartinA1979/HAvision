@@ -14,7 +14,7 @@ a:hover > .icon-arrow, a:hover .path-more .icon-arrow { transform: translateX(3p
 .band--dark { background: var(--navy); }
 .band--dark h2 { color: var(--on-dark); }
 .band--dark p { color: var(--on-dark-soft); }
-.band--dark .eyebrow { color: var(--accent); }
+.band--dark .eyebrow { color: var(--accent-on-dark); }
 .section-head--center { margin-inline: auto; justify-items: center; text-align: center; }
 
 .ticks { list-style: none; display: grid; gap: .5rem; font-size: .97rem; }
@@ -214,15 +214,15 @@ a:hover > .icon-arrow, a:hover .path-more .icon-arrow { transform: translateX(3p
 .cta-contact { display: grid; gap: 1.1rem; justify-items: start; }
 .cta-phone { color: var(--on-dark); font-size: 1.25rem; font-weight: 700; }
 .cta-phone:hover { color: var(--accent); }
-.cta-phone span { display: block; color: var(--accent); font-size: .8rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+.cta-phone span { display: block; color: var(--accent-on-dark); font-size: .8rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
 
 /* ---------- Responsive ---------- */
-@media (max-width: 1080px) {
+@media (max-width: 67.5em) {
   .before-card { transform: rotate(-2deg); }
   .ui-card--after { width: min(320px, 94%); transform: rotate(1.5deg); }
   .signals, .examples, .proofs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-@media (max-width: 860px) {
+@media (max-width: 53.75em) {
   .paths, .app-grid, .custom-hero, .included, .faq, .solution, .versus { grid-template-columns: minmax(0, 1fr); }
   .solution--rev .solution-copy { order: 0; }
   .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 24px; }
@@ -231,7 +231,7 @@ a:hover > .icon-arrow, a:hover .path-more .icon-arrow { transform: translateX(3p
   .steps--3 { grid-template-columns: minmax(0, 1fr); }
   .steps::before { display: none; }
 }
-@media (max-width: 640px) {
+@media (max-width: 40em) {
   /* Tabelle: Zeilenüberschrift über die zwei Spalten */
   .ways, .ways thead, .ways tbody { display: block; }
   .ways tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--line); }
@@ -240,7 +240,7 @@ a:hover > .icon-arrow, a:hover .path-more .icon-arrow { transform: translateX(3p
   .ways th, .ways td { padding: 12px 14px; border-top: 0; font-size: .93rem; }
   .ways tbody th, .ways .ways-both { grid-column: 1 / -1; }
 }
-@media (max-width: 560px) {
+@media (max-width: 35em) {
   .signals, .examples, .proofs, .steps, .included-list { grid-template-columns: minmax(0, 1fr); }
   .custom-hero-actions .btn, .crosslink .btn { width: 100%; }
   .hero-person { border-radius: 20px; }

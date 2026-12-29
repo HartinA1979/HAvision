@@ -25,3 +25,17 @@ Ansehen: `design/index.html` direkt im Browser öffnen.
 1. Design der Startseite abnehmen
 2. Übrige Seiten im gleichen Stil: Über HAvision, Leistungen, Referenzen (Übersicht und Detailseiten), Kontakt
 3. Übertragung in das WordPress-Theme `havision` (benötigt den bestehenden Theme-Code, damit Custom Post Type `reference`, Meta-Felder und Kontaktformular-Handler kompatibel bleiben)
+
+## Korrigierte Theme-Dateien (Barrierefreiheit)
+
+`theme/havision/` enthält nur die geänderten Dateien des Live-Themes, in derselben Ordnerstruktur wie `wp-content/themes/havision/`. Basis ist der Live-Stand vom 29.12.2026.
+
+| Datei | Änderung |
+|---|---|
+| `style.css` | Fokusring `--focus`, helles Türkis `--accent-on-dark`, Schriftgröße in `rem`, Breakpoints in `em`, Header-Bild unter 1440 px dunkler, Silbentrennung bei stark vergrößerter Schrift |
+| `assets/css/home.css` | Hero-Abdunklung, Türkis, Breakpoints |
+| `assets/css/pages.css` | Feldrahmen `--field-line`, Fokus der Auswahl-Chips, Türkis, Breakpoints |
+| `assets/css/referenzen.css` | Türkis, Breakpoints |
+| `assets/js/app.js` | Breakpoint des Burger-Menüs passend zum CSS (`56.25em`) |
+
+Einspielen: bestehende Dateien sichern, alle fünf zusammen hochladen, danach den Seiten-Cache leeren.

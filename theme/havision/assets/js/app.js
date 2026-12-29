@@ -16,7 +16,7 @@
     const menuToggle = document.querySelector('.menu-toggle');
     if (!header || !siteNav || !menuToggle) return;
 
-    const mq = window.matchMedia('(max-width: 900px)');
+    const mq = window.matchMedia('(max-width: 56.25em)');
 
     function setOpen(open){
       siteNav.classList.toggle('is-open', open);
