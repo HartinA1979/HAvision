@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Entwurf Startseite | HAvision</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+<a class="sprung" href="#main">Zum Inhalt</a>
+<header class="kopf">
+  <div class="innen">
+    <a class="logo" href="#top"><img src="img/logo.webp" width="360" height="156" alt="HAvision, zur Startseite"></a>
+    <button class="menue-knopf" type="button" aria-expanded="false" aria-controls="menue" aria-label="Menü öffnen">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path class="auf" d="M3 7h18M3 12h18M3 17h18"/><path class="zu" d="M5 5l14 14M19 5L5 19"/></svg>
+    </button>
+    <nav class="menue" id="menue" aria-label="Hauptmenü">
+      <ul><li><a href="https://ha-vision.at/leistungen/">Lösungen</a></li><li><a href="https://ha-vision.at/referenzen/">Referenzen</a></li><li><a href="https://ha-vision.at/ueber-havision/">Über HAvision</a></li><li><a href="https://ha-vision.at/kontakt/">Kontakt</a></li></ul>
+      <a class="knopf" href="#anfrage">Erstgespräch anfragen</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="einstieg">
+    <div class="innen">
+      <h1>Die App, die zu deinem Betrieb passt.</h1>
+      <p>Wir sind Alexander und Adrijana aus Wörgl. Wir bauen Web- und Handy-Apps für Salons, Handwerk und kleine Betriebe in Tirol.</p>
+      <div class="aktionen"><a class="knopf" href="#anfrage">Erstgespräch anfragen</a><a class="knopf knopf--leise" href="#apps">Eigene Apps ansehen</a></div>
+      <p class="klein">Das Erstgespräch ist kostenlos und unverbindlich.</p>
+    </div>
+    <picture class="einstieg-bild"><source media="(max-width: 56.25em)" srcset="img/team-klein.webp"><img src="img/team.webp" width="1800" height="1200" alt="Alexander und Adrijana Hartinger in HAvision-Shirts" fetchpriority="high"></picture>
+  </section>
+
+  <section class="umzug band">
+    <div class="innen">
+      <h2>Was heute am Zettel steht, hast du morgen in der App.</h2>
+      <div class="reiter" role="tablist" aria-label="Dein Betrieb" hidden>
+        <button type="button" role="tab" id="r-friseur" aria-controls="f-friseur" aria-selected="true">Friseursalon</button>
+        <button type="button" role="tab" id="r-kosmetik" aria-controls="f-kosmetik" aria-selected="false">Kosmetik</button>
+        <button type="button" role="tab" id="r-handwerk" aria-controls="f-handwerk" aria-selected="false">Handwerk</button>
+        <button type="button" role="tab" id="r-allein" aria-controls="f-allein" aria-selected="false">Allein im Betrieb</button>
+        
+      </div>
+      <div class="fall" id="f-friseur" role="tabpanel" aria-labelledby="r-friseur">
+        <div class="zettel">
+          <p class="zettel-kopf"><span>Terminbuch</span><span>Dienstag</span></p>
+          <ul><li>9:00 Maria K., Schnitt</li><li>10:00 Sabine L., Färben</li><li><s>14:30 Petra?</s> ruft nochmal an</li><li><span class="dick">Do: wer hat abgesagt??</span></li></ul>
+        </div>
+        <div class="app">
+          <p class="app-kopf">Termine<span>Dienstag</span></p>
+          <ul><li><div><b>Haarschnitt</b><small>09:00, Maria K.</small></div><span class="stand">erinnert</span></li><li><div><b>Färben</b><small>10:00, Sabine L.</small></div><span class="stand">erinnert</span></li><li><div><b>Strähnen</b><small>14:30, Petra M.</small></div><span class="stand">online gebucht</span></li><li><div><b>Freie Zeit</b><small>Donnerstag, 11:00</small></div><span class="stand">wieder buchbar</span></li></ul>
+        </div>
+        <div class="fall-text"><h3>Weniger Telefon, volle Termine</h3><p>Deine Kundinnen buchen abends am Sofa, statt während eines Haarschnitts anzurufen. An den Termin erinnert die App.</p></div>
+      </div>
+      <div class="fall" id="f-kosmetik" role="tabpanel" aria-labelledby="r-kosmetik">
+        <div class="zettel">
+          <p class="zettel-kopf"><span>Karteikarte</span><span>Fr. Berger</span></p>
+          <ul><li>zuletzt: 12. März, Gesicht</li><li>verträgt <span class="dick">kein</span> Parfum!</li><li>Serum… welches war das?</li><li>neuer Termin: ruft an</li></ul>
+        </div>
+        <div class="app">
+          <p class="app-kopf">Kundenkartei<span>Eva Berger</span></p>
+          <ul><li><div><b>Gesichtsbehandlung</b><small>zuletzt am 12. März</small></div><span class="stand">im Verlauf</span></li><li><div><b>Ohne Duftstoffe</b><small>Verträglichkeit</small></div><span class="stand">vermerkt</span></li><li><div><b>Serum, 30 ml</b><small>Produkt vom letzten Mal</small></div><span class="stand">gespeichert</span></li><li><div><b>Dienstag, 9:30</b><small>nächster Termin</small></div><span class="stand">online gebucht</span></li></ul>
+        </div>
+        <div class="fall-text"><h3>Alles in der Kartei, bevor sie den Raum betritt</h3><p>Behandlungen, Verträglichkeiten und Produkte stehen bei der Kundin. Das passt auch für Fußpflege und für mehrere Räume.</p></div>
+      </div>
+      <div class="fall" id="f-handwerk" role="tabpanel" aria-labelledby="r-handwerk">
+        <div class="zettel">
+          <p class="zettel-kopf"><span>Regiebericht</span><span>Bad Huber</span></p>
+          <ul><li>7,5 Std. (mit Lukas)</li><li>Silikon 3×, Fliesen 12</li><li>Anfahrt noch dazu!</li><li><span class="dick">Rechnung schreiben!!</span></li></ul>
+        </div>
+        <div class="app">
+          <p class="app-kopf">Auftrag<span>Bad, Familie Huber</span></p>
+          <ul><li><div><b>7,5 Stunden</b><small>Lukas, am Handy erfasst</small></div><span class="stand">gebucht</span></li><li><div><b>2 Materialien</b><small>Silikon, Fliesen</small></div><span class="stand">gebucht</span></li><li><div><b>Anfahrt</b><small>aus dem Angebot</small></div><span class="stand">übernommen</span></li><li><div><b>Rechnung</b><small>aus Zeit und Material</small></div><span class="stand">Entwurf fertig</span></li></ul>
+        </div>
+        <div class="fall-text"><h3>Von der Baustelle direkt ins Büro</h3><p>Stunden und Material werden vor Ort erfasst. Im Büro wird daraus die Rechnung, und niemand muss Zettel abtippen.</p></div>
+      </div>
+      <div class="fall" id="f-allein" role="tabpanel" aria-labelledby="r-allein">
+        <div class="zettel">
+          <p class="zettel-kopf"><span>Notizblock</span><span>Mittwoch</span></p>
+          <ul><li>Angebot Mayr: schon weg?</li><li>Re. 14 bezahlt??</li><li><s>Kilometer Oktober</s></li><li>wo ist die <span class="dick">Excel-Liste</span></li></ul>
+        </div>
+        <div class="app">
+          <p class="app-kopf">Übersicht<span>Mittwoch</span></p>
+          <ul><li><div><b>Angebot Mayr</b><small>gesendet am 3. Oktober</small></div><span class="stand">angenommen</span></li><li><div><b>Rechnung 14</b><small>fällig am 15. Oktober</small></div><span class="stand">bezahlt</span></li><li><div><b>Kilometer Oktober</b><small>6 Fahrten</small></div><span class="stand">erfasst</span></li><li><div><b>Kundenliste</b><small>aus Excel übernommen</small></div><span class="stand">an einem Ort</span></li></ul>
+        </div>
+        <div class="fall-text"><h3>Genau dein Ablauf, sonst nichts</h3><p>Du fängst klein an und erweiterst später. Eine vorhandene Lösung bauen wir gern aus, statt neu anzufangen.</p></div>
+      </div>
+      <p class="beispiel">Alle Namen und Daten sind Beispiele. Deine App zeigt, was dein Ablauf braucht.</p>
+    </div>
+  </section>
+
+  <section class="bauen band">
+    <div class="innen">
+      <div class="bauen-text"><h2>Was wir für Betriebe bauen</h2><p class="vorspann">Als Web-App im Browser oder als Handy-App, je nachdem, was bei dir besser passt.</p><a href="https://ha-vision.at/leistungen/">Alle Lösungen im Detail</a></div>
+      <ul class="bauen-liste">
+        <li><h3><a href="https://ha-vision.at/leistungen/#termine">Terminbuchung und Kundenkartei</a></h3><p>Deine Kunden buchen rund um die Uhr. Notizen und Verlauf stehen beim Termin.</p></li>
+        <li><h3><a href="https://ha-vision.at/leistungen/#rechnungen">Angebote, Aufträge und Rechnungen</a></h3><p>Aus dem Angebot wird der Auftrag, aus dem Auftrag die Rechnung.</p></li>
+        <li><h3><a href="https://ha-vision.at/leistungen/#zeiterfassung">Zeiterfassung und Einsatzplan</a></h3><p>Alle im Team sehen am Handy, wer wann wo arbeitet.</p></li>
+        <li><h3><a href="https://ha-vision.at/leistungen/#kunden-app">Eine App für deine Kunden</a></h3><p>Mit deinem Namen und Logo am Startbildschirm deiner Stammkunden.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="eigene band" id="apps">
+    <div class="innen">
+      <h2>Diese Apps haben wir selbst entwickelt</h2>
+      <p class="vorspann">Zwei davon kannst du heute schon verwenden.</p>
+      <div class="fertig">
+        <article><img src="img/sitzungspilot.webp" width="1024" height="640" loading="lazy" alt="SitzungsPilot auf zwei Handys: Auswahl des Sitzungstyps und laufende Aufnahme"><h3>SitzungsPilot</h3><p>Nimmt deine Sitzung auf und macht daraus ein fertiges Word-Protokoll. Für Vereine, Gemeinden und Firmen, auf Android.</p><p class="links"><a href="https://play.google.com/store/apps/details?id=at.havision.esv.sitzungspilot">Bei Google Play ansehen</a><a href="https://ha-vision.at/referenzen/sitzungspilot/">Mehr über SitzungsPilot</a></p></article>
+        <article><img src="img/zahlenprofi.webp" width="1024" height="640" loading="lazy" alt="ZahlenProfi am Computer und am Handy: Zählaufgabe mit bunten Bildern"><h3>ZahlenProfi</h3><p>Mathe üben in der Volksschule. Kinder rechnen mit bunten Bildern, Lehrkräfte behalten den Überblick. Läuft im Browser.</p><p class="links"><a href="https://zahlenprofi.com">zahlenprofi.com öffnen</a><a href="https://ha-vision.at/referenzen/zahlenprofi/">Mehr über ZahlenProfi</a></p></article>
+      </div>
+      <h3 class="zwischen">Daran arbeiten wir gerade</h3>
+      <ul class="arbeit">
+        <li><img src="img/plenvo.webp" width="1024" height="640" loading="lazy" alt=""><div><h3><a href="https://ha-vision.at/referenzen/plenvo/">Plenvo</a></h3><p>Vom Angebot bis zur bezahlten Rechnung, für Handwerk und Dienstleister.</p></div><p class="wann">In der Testphase, verfügbar ab dem 1. Quartal 2027</p></li>
+        <li><img src="img/planomia.webp" width="1024" height="640" loading="lazy" alt=""><div><h3><a href="https://ha-vision.at/referenzen/hascheduler-terminplaner-fuer-friseur-kosmetik-und-fusspflege/">PlanOmia</a></h3><p>Der Kalender, der Einwirkzeiten kennt. Für Friseur, Kosmetik und Fußpflege.</p></div><p class="wann">In Entwicklung</p></li>
+        <li><img src="img/medidoku.webp" width="640" height="400" loading="lazy" alt=""><div><h3><a href="https://ha-vision.at/referenzen/medidoku/">MediDoku</a></h3><p>Macht aus dem Patientengespräch einen Entwurf für die Dokumentation, den die Ärztin oder der Arzt prüft.</p></div><p class="wann">In Entwicklung</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ablauf band">
+    <div class="innen">
+      <h2>In vier Schritten zu deiner App</h2>
+      <ol>
+        <li><h3>Gespräch</h3><p>Du erzählst, wo es im Alltag hakt. Wir hören zu und stellen Fragen.</p></li>
+        <li><h3>Konzept</h3><p>Du siehst, wie die Lösung aussehen könnte, und bekommst einen Preisrahmen. Erst dann entscheidest du.</p></li>
+        <li><h3>Umsetzung</h3><p>Wir zeigen dir Zwischenstände, und du gibst Rückmeldung, bevor etwas fertig ist.</p></li>
+        <li><h3>Betreuung</h3><p>Wir führen dich ein und bleiben danach deine Ansprechpartner.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="fragen band">
+    <div class="innen">
+      <div><h2>Was Betriebe vorher wissen wollen</h2><p class="vorspann">Deine Frage fehlt? Ruf Alexander an: <a href="tel:+436767920559">0676 792 05 59</a></p></div>
+      <div>
+        <details><summary>Was kostet eine eigene App?</summary><p>Das hängt davon ab, was sie können soll. Nach dem kostenlosen Erstgespräch bekommst du ein Konzept mit Preisrahmen. Bis dahin zahlst du nichts und sagst nichts zu.</p></details>
+        <details><summary>Brauche ich eine Web-App oder eine Handy-App?</summary><p>Eine Web-App läuft im Browser auf jedem Gerät, ohne Installation. Eine Handy-App lohnt sich, wenn deine Kunden sie regelmäßig nutzen. Oft geht beides aus einer Grundlage.</p></details>
+        <details><summary>Ich habe noch keine genaue Vorstellung. Geht das?</summary><p>Ja, das ist der Normalfall. Erzähl uns, wo im Alltag Zeit verloren geht, und wir klären gemeinsam, was eine App leisten soll.</p></details>
+        <details><summary>Könnt ihr eine bestehende Lösung erweitern?</summary><p>Ja. Wenn das für dich sinnvoller ist, bauen wir aus, was du schon hast.</p></details>
+        <details><summary>Womit entwickelt ihr?</summary><p>Mit C#, .NET, Blazor, .NET MAUI und SQL Server. Web-App und Handy-App entstehen so aus einer gemeinsamen Codebasis und lassen sich später erweitern.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="anfrage band" id="anfrage">
+    <div class="innen">
+      <div class="anfrage-text">
+        <h2>Wo verlierst du im Alltag am meisten Zeit?</h2>
+        <p class="vorspann">Erzähl uns davon. Du sprichst vom ersten Tag an mit uns beiden, nicht mit einer Hotline.</p>
+        <ul class="leute">
+          <li><img src="img/alexander-portrait.webp" width="208" height="208" loading="lazy" alt=""><div><b>Alexander Hartinger</b>Entwicklung und Technik<br><a href="tel:+436767920559">0676 792 05 59</a></div></li>
+          <li><img src="img/adrijana-portrait.webp" width="208" height="208" loading="lazy" alt=""><div><b>Adrijana Hartinger</b>Organisation und Termine<br><a href="tel:+436507949320">0650 794 93 20</a></div></li>
+        </ul>
+        <p><a href="mailto:info@ha-vision.at">info@ha-vision.at</a></p>
+      </div>
+      <form class="formular" onsubmit="return false">
+        <h3>Erstgespräch anfragen</h3>
+        <div class="paar"><label>Name<input type="text" autocomplete="name" required></label><label><div>Telefon <span>(optional)</span></div><input type="tel" autocomplete="tel"></label></div>
+        <label>E-Mail<input type="email" autocomplete="email" required></label>
+        <label><div>Dein Betrieb <span>(optional)</span></div><select><option value="">Bitte wählen</option><option>Friseursalon</option><option>Kosmetik / Beauty / Fußpflege</option><option>Handwerksbetrieb</option><option>Einzelunternehmer / Dienstleister</option><option>Sonstiges</option></select></label>
+        <label>Was soll einfacher werden?<textarea required placeholder="z. B. Termine laufen über Telefon und WhatsApp, und wir verlieren den Überblick"></textarea></label>
+        <button class="knopf" type="submit">Erstgespräch anfragen</button>
+        <p>Wir verwenden deine Angaben nur für diese Anfrage. Mehr dazu in der <a href="https://ha-vision.at/datenschutz/">Datenschutzerklärung</a>.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="fuss">
+  <div class="innen">
+    <div><img src="img/logo.webp" width="360" height="156" alt="HAvision"><p>Innovation sehen, Zukunft gestalten.</p></div>
+    <address style="font-style:normal">Eichenweg 1/2<br>6300 Wörgl<br>Österreich</address>
+    <ul><li><a href="https://ha-vision.at/impressum/">Impressum</a></li><li><a href="https://ha-vision.at/datenschutz/">Datenschutz</a></li><li><a href="https://ha-vision.at/kontakt/">Kontakt</a></li></ul>
+    <p>UID: ATU82655315<br>Aufsichtsbehörde: Bezirkshauptmannschaft Kufstein</p>
+    <p class="fuss-ende">© 2026 HAvision</p>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
